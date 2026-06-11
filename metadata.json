@@ -1,0 +1,6 @@
+{
+  "name": "Evaluador de Recursos Educativos Digitales",
+  "description": "Portafolio académico interactivo sobre modelos de evaluación de Recursos Educativos Digitales (RED) como CODA, LORI y HEODAR, aplicado a ReadWorks y Educaplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
